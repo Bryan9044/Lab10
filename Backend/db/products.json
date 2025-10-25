@@ -1,0 +1,110 @@
+[
+  {
+    "id": 1,
+    "name": "Laptop",
+    "sku": "LAP123",
+    "price": 1200.99,
+    "stock": 10,
+    "category": "Electronics",
+    "description": "A high-performance laptop suitable for all your computing needs."
+  },
+  {
+    "id": 2,
+    "name": "Pikachu",
+    "sku": "SK3123",
+    "price": 50,
+    "stock": 10,
+    "category": "Categoria nueva",
+    "description": "Nueva descripción"
+  },
+  {
+    "id": 5,
+    "name": "Mouse Gamer",
+    "sku": "MG123",
+    "price": 49.99,
+    "stock": 20,
+    "category": "Electrónica",
+    "description": "Mouse con iluminación RGB y alta precisión"
+  },
+  {
+    "id": 6,
+    "name": "Teclado Mecánico",
+    "sku": "TEC456",
+    "price": 89.99,
+    "stock": 15,
+    "category": "Electrónica",
+    "description": "Teclado con switches azules y retroiluminación RGB personalizable."
+  },
+  {
+    "id": 7,
+    "name": "Cafetera Italiana",
+    "sku": "CAF789",
+    "price": 35.50,
+    "stock": 8,
+    "category": "Hogar",
+    "description": "Cafetera clásica de aluminio para preparar espresso en cocina convencional."
+  },
+  {
+    "id": 8,
+    "name": "Auriculares Bluetooth",
+    "sku": "AUD321",
+    "price": 59.99,
+    "stock": 25,
+    "category": "Tecnología",
+    "description": "Auriculares inalámbricos con cancelación de ruido y micrófono integrado."
+  },
+  {
+    "id": 9,
+    "name": "Libro: Introducción a la Programación",
+    "sku": "LIB001",
+    "price": 22.00,
+    "stock": 12,
+    "category": "Educación",
+    "description": "Manual básico para aprender lógica y estructuras de programación en JavaScript."
+  },
+  {
+    "id": 10,
+    "name": "Planta Suculenta",
+    "sku": "PLT777",
+    "price": 12.99,
+    "stock": 30,
+    "category": "Decoración",
+    "description": "Planta decorativa de bajo mantenimiento ideal para interiores."
+  },
+  {
+    "id": 11,
+    "name": "Camisa Retro",
+    "sku": "MOD202",
+    "price": 29.90,
+    "stock": 18,
+    "category": "Moda",
+    "description": "Camisa con estampado vintage y corte relajado, estilo años 80."
+  },
+  {
+    "id": 12,
+    "name": "Set de Herramientas",
+    "sku": "HRM900",
+    "price": 75.00,
+    "stock": 5,
+    "category": "Ferretería",
+    "description": "Maletín con 40 piezas para reparaciones domésticas y proyectos DIY."
+  },
+  {
+    "id": 13,
+    "name": "Reloj Inteligente",
+    "sku": "REL555",
+    "price": 199.99,
+    "stock": 14,
+    "category": "Tecnología",
+    "description": "Te mide la presión arterial, da alertas al celular y ve tu actividad fisica"
+  },
+  {
+    "id": 14,
+    "name": "Silla Ergonómica",
+    "sku": "SIL888",
+    "price": 150.00,
+    "stock": 7,
+    "category": "Muebles",
+    "description": "Silla de oficina para gente que chambea"
+  }
+]
